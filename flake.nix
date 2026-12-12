@@ -57,7 +57,6 @@
                                   --mw-version ${packages._meta.branch} --output "$TMPDIR" \
                                   --extension Description2 \
                                   --extension EditSubpages \
-                                  --extension Interwiki \
                                   --extension NativeSvgHandler \
                                   --extension OpenGraphMeta \
                                   --extension UserMerge \
