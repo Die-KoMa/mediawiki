@@ -166,7 +166,6 @@ with lib;
               ParserFunctions = null;
               ReplaceText = null;
               VisualEditor = null;
-              Interwiki = null;
             };
 
           database = {
