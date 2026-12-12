@@ -75,10 +75,10 @@ let
     "mediawiki/semantic-media-wiki" = {
       targetDir = "";
       src = composerEnv.buildZipPackage {
-        name = "mediawiki-semantic-media-wiki-60637e855c294f3d223ddeef57af24338def7a8a";
+        name = "mediawiki-semantic-media-wiki-bcc3cbf4884f0474232a68d3eff060f93a506379";
         src = fetchurl {
-          url = "https://api.github.com/repos/SemanticMediaWiki/SemanticMediaWiki/zipball/60637e855c294f3d223ddeef57af24338def7a8a";
-          sha256 = "1a11jb14kyy97gdigj18k1qaxbh17060mf10nbfsmqqasnk6nc6s";
+          url = "https://api.github.com/repos/SemanticMediaWiki/SemanticMediaWiki/zipball/bcc3cbf4884f0474232a68d3eff060f93a506379";
+          sha256 = "1jfdvj3zbkyzi26karkwbixik73f3r98r0imz284325yk3r7yhmw";
         };
       };
     };

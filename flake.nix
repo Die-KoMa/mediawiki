@@ -1,6 +1,6 @@
 {
   inputs = {
-    nixpkgs.url = "https://channels.nixos.org/nixos-26.05/nixexprs.tar.xz";
+    nixpkgs.url = "https://channels.nixos.org/nixos-26.11/nixexprs.tar.zst";
     composer2nix = {
       url = "github:svanderburg/composer2nix";
       flake = false;
@@ -46,36 +46,36 @@
               };
 
               text = ''
-                pushd packages
-                TMPDIR=$(mktemp --directory)
-                COMPOSER_HOME="$TMPDIR"
-                export COMPOSER_HOME
+                                pushd packages
+                                TMPDIR=$(mktemp --directory)
+                                COMPOSER_HOME="$TMPDIR"
+                                export COMPOSER_HOME
 
-                cp "${./packages/composer.json}" "$TMPDIR"/config.json
+                                cp "${./packages/composer.json}" "$TMPDIR"/config.json
 
-                mediawiki-extdist \
-                  --mw-version ${packages._meta.branch} --output "$TMPDIR" \
-                  --extension Description2 \
-                  --extension EditSubpages \
-                  --extension Interwiki \
-                  --extension NativeSvgHandler \
-                  --extension OpenGraphMeta \
-                  --extension UserMerge \
-                  --extension Variables
-		mediawiki-extdist \
-                  --mw-version master --output "$TMPDIR" \
-                  --extension PageForms
+                                mediawiki-extdist \
+                                  --mw-version ${packages._meta.branch} --output "$TMPDIR" \
+                                  --extension Description2 \
+                                  --extension EditSubpages \
+                                  --extension Interwiki \
+                                  --extension NativeSvgHandler \
+                                  --extension OpenGraphMeta \
+                                  --extension UserMerge \
+                                  --extension Variables
+                		mediawiki-extdist \
+                                  --mw-version master --output "$TMPDIR" \
+                                  --extension PageForms
 
-                cp "$TMPDIR"/*.tar.gz .
-                git add ./*-${packages._meta.branch}.tar.gz
+                                cp "$TMPDIR"/*.tar.gz .
+                                git add ./*-${packages._meta.branch}.tar.gz
 
-                pushd SemanticMediaWiki
-                rm -f composer.lock
-                composer2nix -p mediawiki/semantic-media-wiki
-                jq -s '.[0] * .[1]' composer.json ../composer.json > "$TMPDIR"/composer-merged.json
-                cp "$TMPDIR"/composer-merged.json composer.json
-                popd
-                git add SemanticMediaWiki
+                                pushd SemanticMediaWiki
+                                rm -f composer.lock
+                                composer2nix -p mediawiki/semantic-media-wiki
+                                jq -s '.[0] * .[1]' composer.json ../composer.json > "$TMPDIR"/composer-merged.json
+                                cp "$TMPDIR"/composer-merged.json composer.json
+                                popd
+                                git add SemanticMediaWiki
               '';
 
               runtimeInputs = [

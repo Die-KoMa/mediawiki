@@ -150,7 +150,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2024-06-24T20:46:46+00:00"
+            "time": "2024-06-24T20:46:46+00:00",
+            "published-time": "2024-06-24T21:01:36+00:00"
         },
         {
             "name": "data-values/common",
@@ -215,7 +216,8 @@
                 "issues": "https://github.com/DataValues/Common/issues",
                 "source": "https://github.com/DataValues/Common/tree/1.2.0"
             },
-            "time": "2024-12-09T23:03:13+00:00"
+            "time": "2024-12-09T23:03:13+00:00",
+            "published-time": "2024-12-09T23:08:26+00:00"
         },
         {
             "name": "data-values/data-values",
@@ -281,7 +283,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-02-04T13:26:44+00:00"
+            "time": "2026-02-04T13:26:44+00:00",
+            "published-time": "2026-02-04T13:28:33+00:00"
         },
         {
             "name": "data-values/interfaces",
@@ -340,7 +343,8 @@
                 "issues": "https://github.com/DataValues/Interfaces/issues",
                 "source": "https://github.com/DataValues/Interfaces/tree/1.2.0"
             },
-            "time": "2024-12-09T23:03:07+00:00"
+            "time": "2024-12-09T23:03:07+00:00",
+            "published-time": "2024-12-09T23:09:49+00:00"
         },
         {
             "name": "data-values/validators",
@@ -404,7 +408,8 @@
                 "irc": "irc://irc.freenode.net/wikidata",
                 "source": "https://github.com/DataValues/Validators/tree/1.0.0"
             },
-            "time": "2021-01-22T19:14:47+00:00"
+            "time": "2021-01-22T19:14:47+00:00",
+            "published-time": "2021-01-24T13:48:13+00:00"
         },
         {
             "name": "jeroen/file-fetcher",
@@ -485,7 +490,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2025-02-26T21:03:11+00:00"
+            "time": "2025-02-26T21:03:11+00:00",
+            "published-time": "2025-02-27T10:57:01+00:00"
         },
         {
             "name": "jeroen/message-reporter",
@@ -549,20 +555,21 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-03-30T22:28:22+00:00"
+            "time": "2026-03-30T22:28:22+00:00",
+            "published-time": "2026-03-30T22:42:11+00:00"
         },
         {
             "name": "mediawiki/semantic-media-wiki",
-            "version": "7.3.1",
+            "version": "7.4.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/SemanticMediaWiki/SemanticMediaWiki.git",
-                "reference": "60637e855c294f3d223ddeef57af24338def7a8a"
+                "reference": "bcc3cbf4884f0474232a68d3eff060f93a506379"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/SemanticMediaWiki/SemanticMediaWiki/zipball/60637e855c294f3d223ddeef57af24338def7a8a",
-                "reference": "60637e855c294f3d223ddeef57af24338def7a8a",
+                "url": "https://api.github.com/repos/SemanticMediaWiki/SemanticMediaWiki/zipball/bcc3cbf4884f0474232a68d3eff060f93a506379",
+                "reference": "bcc3cbf4884f0474232a68d3eff060f93a506379",
                 "shasum": ""
             },
             "require": {
@@ -651,7 +658,8 @@
                     "type": "open_collective"
                 }
             ],
-            "time": "2026-09-28T18:23:29+00:00"
+            "time": "2026-11-10T23:03:53+00:00",
+            "published-time": "2026-11-10T23:11:53+00:00"
         },
         {
             "name": "param-processor/param-processor",
@@ -725,7 +733,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-06-03T03:06:52+00:00"
+            "time": "2026-06-03T03:06:52+00:00",
+            "published-time": "2026-06-03T03:07:16+00:00"
         },
         {
             "name": "psr/log",
@@ -775,7 +784,8 @@
             "support": {
                 "source": "https://github.com/php-fig/log/tree/3.0.2"
             },
-            "time": "2024-09-11T13:17:53+00:00"
+            "time": "2024-09-11T13:17:53+00:00",
+            "published-time": "2024-09-11T13:21:14+00:00"
         },
         {
             "name": "serialization/serialization",
@@ -836,7 +846,8 @@
                 "irc": "irc://irc.freenode.net/wikidata",
                 "source": "https://github.com/wmde/Serialization/tree/4.1.0"
             },
-            "time": "2024-12-11T14:47:31+00:00"
+            "time": "2024-12-11T14:47:31+00:00",
+            "published-time": "2024-12-11T14:48:00+00:00"
         },
         {
             "name": "wikimedia/textcat",
@@ -889,7 +900,8 @@
             "support": {
                 "source": "https://github.com/wikimedia/textcat/tree/2.0.0"
             },
-            "time": "2022-03-15T15:54:48+00:00"
+            "time": "2022-03-15T15:54:48+00:00",
+            "published-time": "2022-03-15T17:27:12+00:00"
         }
     ],
     "packages-dev": [],
@@ -900,5 +912,5 @@
     "prefer-lowest": false,
     "platform": {},
     "platform-dev": {},
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }
